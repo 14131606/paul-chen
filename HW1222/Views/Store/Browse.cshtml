@@ -1,0 +1,115 @@
+﻿@model HW1222.Models.Genre
+
+<h2>瀏覽商品: @Model.Name</h2>
+
+@if (Model.Name == "專輯" || Model.Name == "Album" || Model.Name == "앨범")
+{
+    <table style="width: 100%; border-collapse: collapse; margin-top: 15px; text-align: left;">
+        <thead>
+                <tr style="background-color: #E6E0F8; color: #4A3F6B;">
+                    <th style="border: 1px solid #C8BFE7; padding: 10px;">商品名稱</th>
+                    <th style="border: 1px solid #C8BFE7; padding: 10px;">款式類型</th>
+                    <th style="border: 1px solid #C8BFE7; padding: 10px;">價格 (元)</th>
+                    <th style="border: 1px solid #C8BFE7; padding: 10px;">庫存狀態</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="border: 1px solid #C8BFE7; padding: 10px;">NewJeans Mini Album</td>
+                    <td style="border: 1px solid #C8BFE7; padding: 10px;">一般款</td>
+                    <td style="border: 1px solid #C8BFE7; padding: 10px;">520</td>
+                    <td style="border: 1px solid #C8BFE7; padding: 10px;">少量現貨</td>
+                </tr>
+            </tbody>
+        </table>
+        }
+else if (Model.Name == "手燈" || Model.Name == "Lightstick" || Model.Name == "응원봉")
+{
+    <table style="width: 100%; border-collapse: collapse; margin-top: 15px; text-align: left;">
+        <thead>
+            <tr style="background-color: #E6E0F8; color: #4A3F6B;">
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">商品名稱</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">款式類型</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">價格 (元)</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">庫存狀態</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">Super Junior 手燈</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">一般款</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">1680</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">現貨</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">EXID 手燈</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">一般款</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">1250</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">現貨</td>
+            </tr>
+        </tbody>
+    </table>
+}
+else if (Model.Name == "小卡" || Model.Name == "Photocard" || Model.Name == "포토카드")
+{
+    <table style="width: 100%; border-collapse: collapse; margin-top: 15px; text-align: left;">
+        <thead>
+            <tr style="background-color: #E6E0F8; color: #4A3F6B;">
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">商品名稱</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">款式類型</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">價格 (元)</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">庫存狀態</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">A2O LITE Photocard</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">限量</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">120</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">現貨</td>
+            </tr>
+        </tbody>
+    </table>
+}
+else if (Model.Name == "官方服飾" || Model.Name == "Apparel" || Model.Name == "공식 의류")
+{
+    <table style="width: 100%; border-collapse: collapse; margin-top: 15px; text-align: left;">
+        <thead>
+            <tr style="background-color: #E6E0F8; color: #4A3F6B;">
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">商品名稱</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">款式類型</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">價格 (元)</th>
+                <th style="border: 1px solid #C8BFE7; padding: 10px;">庫存狀態</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">Super Junior-83z 官方服飾</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">限量</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">2000</td>
+                <td style="border: 1px solid #C8BFE7; padding: 10px;">預購中</td>
+            </tr>
+        </tbody>
+    </table>
+}
+else
+{
+<table style="width: 100%; border-collapse: collapse; margin-top: 15px; text-align: left;">
+    <thead>
+        <tr style="background-color: #E6E0F8; color: #4A3F6B;">
+            <th style="border: 1px solid #C8BFE7; padding: 10px;">商品名稱</th>
+            <th style="border: 1px solid #C8BFE7; padding: 10px;">款式類型</th>
+            <th style="border: 1px solid #C8BFE7; padding: 10px;">價格 (元)</th>
+            <th style="border: 1px solid #C8BFE7; padding: 10px;">庫存狀態</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="border: 1px solid #C8BFE7; padding: 10px;">TWICE 迷你吊飾</td>
+            <td style="border: 1px solid #C8BFE7; padding: 10px;">一般款</td>
+            <td style="border: 1px solid #C8BFE7; padding: 10px;">690</td>
+            <td style="border: 1px solid #C8BFE7; padding: 10px;">現貨</td>
+        </tr>
+    </tbody>
+</table>
+}

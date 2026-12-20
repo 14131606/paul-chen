@@ -1,0 +1,44 @@
+﻿<h2>首頁</h2>
+
+<h3><span>@ViewBag.school</span>系統</h3>
+<form action="/Home/CheckPwd" method="post">
+    帳號:<input type="text" id="B" name="Y" />
+    密碼:<input type="text" id="A" name="X"/>
+    <input type="submit" value="登入"/>
+</form>
+<div>@TempData["result"]</div>
+
+
+
+@model IEnumerable<HW1222.Models.TeaOrder>
+@* 只有登入成功，才會顯示下面的紀錄與總花費 *@
+@if (TempData["isLogin"] != null && (bool)TempData["isLogin"])
+{
+<br />
+<br />
+<h3>過去紀錄</h3>
+
+    int total = 0;
+
+foreach(var X in Model)
+{
+    total = total + X.money;
+<h2>您訂購
+    @if(X.sugar){<span>[限量]</span>}
+    else
+    {
+        <span>[一般款]</span>
+    }
+    <span>@X.product</span>
+    <span>@X.number</span>個
+    共 <span>@X.money</span> 元
+</h2>
+}
+<h2 style="color: #8E7AB5;">
+        累積總花費：@total 元
+</h2>
+}
+else
+{
+    <p style="margin-top: 20px; color: #8E7AB5;">請先登入帳號密碼，即可查看過去的購買紀錄與總花費。</p>
+}

@@ -1,0 +1,17 @@
+﻿@model IEnumerable<HW1222.Models.Genre>
+<h3>瀏覽商品種類</h3>
+<p>
+    共 @Model.Count()
+    種分類:
+</p>
+<ul>
+    @foreach (var genre in Model)
+    {
+        <li>
+            @Html.ActionLink(genre.Name, "Browse", new { genre = genre.Name })
+            @Html.ActionLink(genre.EnglishName, "Browse", new { genre = genre.EnglishName })
+            @Html.ActionLink(genre.KoreanName, "Browse", new { genre = genre.KoreanName })
+   
+        </li>
+    }
+</ul>
